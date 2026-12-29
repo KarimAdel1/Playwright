@@ -2,7 +2,7 @@ import { Page } from "@playwright/test";
 import { expect, test } from "../fixtures/fixtures";
 import * as testDate from "./testDate/testDate.json";
 import productPage from "./pages/productPage/productPage";
-import LoginPage from "./pages/LoginPage/loginpage";
+import LoginPage from "./pages/loginPage/loginpage";
 
 let page: Page;
 let loginPage: LoginPage;
@@ -49,5 +49,8 @@ test("outsidesuite  @Confirmation", async () => {
   console.log("am outside suite regression");
 });
 test("outsidesuite  @Retest", async () => {
+  console.log("am outside suite regression");
+});
+test("outsidesuite  @Approved", async () => {
   console.log("am outside suite regression");
 });

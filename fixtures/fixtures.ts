@@ -1,5 +1,5 @@
 import { test as baseTest } from "@playwright/test";
-import LoginPage from "../tests/pages/LoginPage/loginpage";
+import LoginPage from "../tests/pages/loginPage/loginpage";
 import productPage from "../tests/pages/productPage/productPage";
 
 type pages = {
