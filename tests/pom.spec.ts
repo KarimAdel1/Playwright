@@ -45,12 +45,3 @@ test("outsidesuite  @regression", async () => {
   console.log("am outside suite regression");
 });
 
-test("outsidesuite  @Confirmation", async () => {
-  console.log("am outside suite regression");
-});
-test("outsidesuite  @Retest", async () => {
-  console.log("am outside suite regression");
-});
-test("outsidesuite  @Approved", async () => {
-  console.log("am outside suite regression");
-});
