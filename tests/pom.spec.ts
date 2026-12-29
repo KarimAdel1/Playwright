@@ -1,7 +1,7 @@
 import { Page } from "@playwright/test";
 import { expect, test } from "../fixtures/fixtures";
 import * as testDate from "./testDate/testDate.json";
-import productPage from "./pages/productPage/productPage";
+import productPage from "./pages/productPage/ProductPage";
 import LoginPage from "./pages/loginPage/loginpage";
 
 let page: Page;
