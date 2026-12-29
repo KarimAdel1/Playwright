@@ -2,8 +2,8 @@ import { expect, test } from "@playwright/test";
 
 test("tobehidden", async ({ page }) => {
   await page.goto("https://the-internet.herokuapp.com/dynamic_loading/1");
-  //   await expect(page.locator('[id="finish"]')).toBeHidden();
-  await expect(page.locator('[id="finish"]')).toBeVisible();
+  await expect(page.locator('[id="finish"]')).toBeHidden();
+
   await page.close();
 });
 
